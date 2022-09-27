@@ -10,6 +10,14 @@
 ![IMG_0757](https://user-images.githubusercontent.com/39229888/192605231-79c305d9-fe62-4a6a-86e6-a5981e6883ef.PNG)
 ![IMG_0755](https://user-images.githubusercontent.com/39229888/192605124-439838d7-b093-4c89-9685-5aa7eae75d3e.PNG)
 
+### ไอเทมในเกม
+* ถุงเลย์ เพิ่มหัวใจ 1 หัวใจ
+![messageImage_1664302699254](https://user-images.githubusercontent.com/93990822/192606375-606177fd-f784-4e60-a43f-f8115f45d93c.jpg)
+* เครื่องคิดเลข เพิ่มจำนวนเครื่องคิดเลขให้ถึงสูงสุด (50 เครื่อง)
+![messageImage_1664302758924](https://user-images.githubusercontent.com/93990822/192606557-99530020-2e02-4693-99fd-91e49448adf2.jpg)
+* กล้วย เพิ่มความเร็วในการวิ่ง
+![messageImage_1664302788547](https://user-images.githubusercontent.com/93990822/192606640-0c5195dd-cfc8-418a-8dbd-8c88d5b82326.jpg)
+
 ## สมาชิก :raising_hand:
 บรรณวัชร วงษ์ภูธร เปรม
 หน้าที่ programmer , tester
