@@ -1,16 +1,16 @@
-## วิธีการเล่น
+## วิธีการเล่น :video_game:
 ### การคุมพื้นฐานของเกมส์
 * กดปุ่ม a เพื่อเดินไปทางซ้าย
 * กดปุ่ม w เพื่อกระโดดหลบสิ่งกีดขวาง
 * กดปุ่ม d เพื่อเดินไปทางขวา
 * กด Spacebar เพื่อทำการโจมตีระยะไกล (โยนเครื่องคิดเลข)
 * คลิ๊กเมาส์ซ้าย เพื่อทำการโจมตีระยะใกล้
-![IMG_0755](https://user-images.githubusercontent.com/39229888/192605124-439838d7-b093-4c89-9685-5aa7eae75d3e.PNG)
+
 ![IMG_0756](https://user-images.githubusercontent.com/39229888/192605189-83617609-9e6d-4f9c-a478-9a15497d2c6c.PNG)
 ![IMG_0757](https://user-images.githubusercontent.com/39229888/192605231-79c305d9-fe62-4a6a-86e6-a5981e6883ef.PNG)
+![IMG_0755](https://user-images.githubusercontent.com/39229888/192605124-439838d7-b093-4c89-9685-5aa7eae75d3e.PNG)
 
-
-## สมาชิก
+## สมาชิก :raising_hand:
 บรรณวัชร วงษ์ภูธร เปรม
 หน้าที่ programmer , tester
 เป็นคนเขียนโค้ด
