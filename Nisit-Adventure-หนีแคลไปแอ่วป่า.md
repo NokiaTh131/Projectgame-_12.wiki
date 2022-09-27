@@ -12,10 +12,15 @@
 
 ### ไอเทมในเกม
 * ถุงเลย์ เพิ่มหัวใจ 1 หัวใจ
+
 ![messageImage_1664302699254](https://user-images.githubusercontent.com/93990822/192606375-606177fd-f784-4e60-a43f-f8115f45d93c.jpg)
+
 * เครื่องคิดเลข เพิ่มจำนวนเครื่องคิดเลขให้ถึงสูงสุด (50 เครื่อง)
+
 ![messageImage_1664302758924](https://user-images.githubusercontent.com/93990822/192606557-99530020-2e02-4693-99fd-91e49448adf2.jpg)
+
 * กล้วย เพิ่มความเร็วในการวิ่ง
+
 ![messageImage_1664302788547](https://user-images.githubusercontent.com/93990822/192606640-0c5195dd-cfc8-418a-8dbd-8c88d5b82326.jpg)
 
 ## สมาชิก :raising_hand:
