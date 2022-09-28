@@ -114,7 +114,7 @@ Concept ของเกมคือ เกมแนวแพลตฟอร์�
 </td>
 <td valign="top" width="25%"> 
   <p align="center">
-    <img style="margin: auto" src="https://user-images.githubusercontent.com/39229888/192725693-8558917d-a786-485c-a9cb-ceee492612ca.png" width="100%">
+    <img style="margin: auto" src="https://user-images.githubusercontent.com/39229888/192773958-defd0378-4fc5-42b1-99b8-6276e658bbc7.png" width="100%">
     <br>
     <p align="center", style="color: black"><strong>บรรณวัชร วงษ์ภูธร (เปรม)</strong>
 
