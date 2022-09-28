@@ -44,8 +44,39 @@ https://scratch.mit.edu/projects/734716382/fullscreen/
 เฟสสอง - บอสจะปล่อยตัวเอฟเป็นสายทั่วแมพพร้อมกับลูกบอลดิฟอินทีเกรต
 ![messageImage_1664340304149](https://user-images.githubusercontent.com/93990822/192691650-c52f3502-a4d9-460c-a914-1a90e7d1f931.jpg)
 
-## สมาชิก :raising_hand:
-บรรณวัชร วงษ์ภูธร เปรม
+## สมาชิกในกลุ่ม :raising_hand:
+<table><tr>
+<td valign="top"> 
+  <p align="center">
+    <img style="margin: auto" src="https://user-images.githubusercontent.com/39229888/192725680-916634c4-6445-4bb4-890a-1db0521cd2ea.png" width="100%">
+    <br>
+    <p align="center", style="color: black"><strong>สุรางค์รัตน์ เตมีศักดิ์ (หมิว)</strong>
+
+หน้าที่ designer , manager 
+* ออกแบบดีไซค์ตัวละครที่เคลื่อนไหวทั้งหมดในเกมรวมถึงบอสและด่านบอส 
+* เป็นคนดูแลจัดการภาพรวมและใน github</p>
+  </p> 
+</td>
+<td valign="top"> 
+  <p align="center">
+    <img style="margin: auto" src="https://user-images.githubusercontent.com/39229888/192726440-6cc74a66-4ac8-4157-beb4-faec8d8d8d82.png" width="75%">
+    <br>
+    <p align="center", style="color: black"><strong>จักรพงษ์ จิณะเสน (เกียร์)</strong>
+
+หน้าที่ programmer , designer
+เป็นคนเขียนโค้ด
+* แอนิเมชั่นของเพลเยอร์และมอนเสตอร์(ท่ายืน ท่าตี)
+* sound ต่างๆภายในเกม
+* การเคลื่อนไหวของแพลตฟอร์ม
+* การทำบอสไฟต์เสตจ(พื้นหลังเฉพาะด่านบอสและการเคลื่อนที่และการโจมตีของบอสและการสั่นของ background)
+* ระบบเด้งโจทย์แคล</p>
+  </p> 
+</td>
+<td valign="top"> 
+  <p align="center">
+    <img style="margin: auto" src="https://user-images.githubusercontent.com/39229888/192725693-8558917d-a786-485c-a9cb-ceee492612ca.png" width="100%">
+    <br>
+    <p align="center", style="color: black"><strong>บรรณวัชร วงษ์ภูธร (เปรม)</strong>
 
 หน้าที่ programmer , tester
 เป็นคนเขียนโค้ด
@@ -55,27 +86,19 @@ https://scratch.mit.edu/projects/734716382/fullscreen/
 * การทำดาเมจของตัวละคร และมอน
 * ระบบหัวใจ(ของตัวละคร มอนสเตอร์ บอส)
 * ไอเทมช่วยเหลือในเกม
-* จุดที่ทำให้ตัวละครตาย(ลาวา แท่งเหล็ก)
-
-
-จักรพงษ์ จิณะเสน เกียร์
-
-หน้าที่ programmer ,designer
-เป็นคนเขียนโค้ด
-* แอนิเมชั่นของเพลเยอร์และมอนเสตอร์(ท่ายืน ท่าตี)
-* soundต่างๆภายในเกม
-* การเคลื่อนไหวของแพลตฟอร์ม
-* การทำบอสไฟต์เสตจ(พื้นหลังเฉพาะด่านบอสและการเคลื่อนที่และการโจมตีของบอสและการสั่นของbackground)
-* ระบบเด้งโจทย์แคล
-
-
-ภูริณี มนตรี แบม
+* จุดที่ทำให้ตัวละครตาย(ลาวา แท่งเหล็ก)</p>
+  </p> 
+</td>
+<td valign="top"> 
+  <p align="center">
+    <img style="margin: auto" src="https://user-images.githubusercontent.com/39229888/192725696-6ee3020c-9c19-4716-b2a0-8f7f3c93baf4.png" width="570">
+    <br>
+    <p align="center", style="color: black"><strong>ภูริณี มนตรี (แบม)</strong>
 
 หน้าที่ tester , designer 
-* เป็นคนทำฉากแมพทั้งหมดในเกม ออกแบบจุดเกิดมอนสเตอร์รวมถึงอุปสรรค และเป็นคนเทสเกมพร้อมบอกจุดบกพร่อง
-
-
-สุรางค์รัตน์ เตมีศักดิ์ หมิว
-
-หน้าที่ designer , manager 
-* ออกแบบดีไซค์ตัวละครที่เคลื่อนไหวทั้งหมดในเกมรวมถึงบอสและด่านบอส เป็นคนดูแลจัดการภาพรวมและใน github
+* เป็นคนทำฉากแมพทั้งหมดในเกม 
+* ออกแบบจุดเกิดมอนสเตอร์รวมถึงอุปสรรค 
+* เป็นคนทดสอบเกมพร้อมบอกจุดบกพร่อง</p>
+  </p> 
+</td>
+</tr></table>
