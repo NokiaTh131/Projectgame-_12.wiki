@@ -86,7 +86,7 @@ Concept ของเกมคือ เกมแนวแพลตฟอร์�
 ---
 # สมาชิกในกลุ่ม :raising_hand:
 <table><tr>
-<td valign="top"> 
+<td valign="top" width="25%"> 
   <p align="center">
     <img style="margin: auto" src="https://user-images.githubusercontent.com/39229888/192725680-916634c4-6445-4bb4-890a-1db0521cd2ea.png" width="100%">
     <br>
@@ -97,9 +97,9 @@ Concept ของเกมคือ เกมแนวแพลตฟอร์�
 * เป็นคนดูแลจัดการภาพรวมและใน Github</p>
   </p> 
 </td>
-<td valign="top"> 
+<td valign="top" width="25%"> 
   <p align="center">
-    <img style="margin: auto" src="https://user-images.githubusercontent.com/39229888/192726440-6cc74a66-4ac8-4157-beb4-faec8d8d8d82.png" width="75%">
+    <img style="margin: auto" src="https://user-images.githubusercontent.com/39229888/192726440-6cc74a66-4ac8-4157-beb4-faec8d8d8d82.png" width="100%">
     <br>
     <p align="center", style="color: black"><strong>จักรพงษ์ จิณะเสน (เกียร์)</strong>
 
@@ -112,7 +112,7 @@ Concept ของเกมคือ เกมแนวแพลตฟอร์�
 * ระบบเด้งโจทย์แคล</p>
   </p> 
 </td>
-<td valign="top"> 
+<td valign="top" width="25%"> 
   <p align="center">
     <img style="margin: auto" src="https://user-images.githubusercontent.com/39229888/192725693-8558917d-a786-485c-a9cb-ceee492612ca.png" width="100%">
     <br>
@@ -129,9 +129,9 @@ Concept ของเกมคือ เกมแนวแพลตฟอร์�
 * จุดที่ทำให้ตัวละครตาย(ลาวา แท่งเหล็ก)</p>
   </p> 
 </td>
-<td valign="top"> 
+<td valign="top" width="25%"> 
   <p align="center">
-    <img style="margin: auto" src="https://user-images.githubusercontent.com/39229888/192725696-6ee3020c-9c19-4716-b2a0-8f7f3c93baf4.png" width="570">
+    <img style="margin: auto" src="https://user-images.githubusercontent.com/39229888/192725696-6ee3020c-9c19-4716-b2a0-8f7f3c93baf4.png" width="100%">
     <br>
     <p align="center", style="color: black"><strong>ภูริณี มนตรี (แบม)</strong>
 
