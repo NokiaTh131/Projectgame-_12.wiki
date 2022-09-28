@@ -23,46 +23,46 @@ Concept ของเกมคือ เกมแนวแพลตฟอร์�
 
 # ไอเทมในเกม :crystal_ball:
 * ถุงเลย์ เพิ่มหัวใจ 1 หัวใจ<br><br>
-<img src="https://user-images.githubusercontent.com/93990822/192606375-606177fd-f784-4e60-a43f-f8115f45d93c.jpg" width="50%"><br>
+<img src="https://user-images.githubusercontent.com/93990822/192606375-606177fd-f784-4e60-a43f-f8115f45d93c.jpg" width="75%"><br>
 
 * เครื่องคิดเลข เพิ่มจำนวนเครื่องคิดเลขให้ถึงสูงสุด (50 เครื่อง)<br><br>
-<img src="https://user-images.githubusercontent.com/93990822/192606557-99530020-2e02-4693-99fd-91e49448adf2.jpg" width="50%"><br>
+<img src="https://user-images.githubusercontent.com/93990822/192606557-99530020-2e02-4693-99fd-91e49448adf2.jpg" width="75%"><br>
 
 * กล้วย เพิ่มความเร็วในการวิ่ง<br><br>
-<img src="https://user-images.githubusercontent.com/93990822/192606640-0c5195dd-cfc8-418a-8dbd-8c88d5b82326.jpg" width="50%"><br>
+<img src="https://user-images.githubusercontent.com/93990822/192606640-0c5195dd-cfc8-418a-8dbd-8c88d5b82326.jpg" width="75%"><br>
 
 ---
 
 ## ด่านปกติ :hocho:
 * ด่านที่ 1 เป็นทางผ่าน<br><br>
-<img src="https://user-images.githubusercontent.com/39229888/192751857-270cd28e-9280-4907-9fb9-e24f107b522f.gif" width="50%"><br>
+<img src="https://user-images.githubusercontent.com/39229888/192751857-270cd28e-9280-4907-9fb9-e24f107b522f.gif" width="70%"><br>
 
 * ด่านที่ 2 จะเจอกับเจ้า Chameleon ซึ่งถ้าเข้าใกล้ตัวด้วยระยะที่กำหนด มอนเตอร์จะทำการ Trigger และโจมตีเราทำให้เราเสียหัวใจได้<br><br>
-<img src="https://user-images.githubusercontent.com/39229888/192751867-7267a987-88fb-4597-a68d-5e72df9da788.gif" width="50%"><br>
+<img src="https://user-images.githubusercontent.com/39229888/192751867-7267a987-88fb-4597-a68d-5e72df9da788.gif" width="70%"><br>
 
 * ด่านที่ 3 จะเจอกับเจ้าเต่าหนาม ซึ่งต้องใช้ทักษะการปาเครื่องคิดเลขของเราเพื่อทำการโจมตีมัน โดยถ้าเรากระโดดไปเหยียบมันตอนตัวมอนเตอร์ยังไม่ตาย ก็จะถูกหนามอันแหลมคม ทิ่มแทงจนทำให้เราเสียเลือดเป็นจำนวนมากได้<br><br>
-<img src="https://user-images.githubusercontent.com/39229888/192751879-03c94715-2d9a-433e-997f-1973df3d87bd.gif" width="50%"><br>
+<img src="https://user-images.githubusercontent.com/39229888/192751879-03c94715-2d9a-433e-997f-1973df3d87bd.gif" width="70%"><br>
 
 * ด่านที่ 4 จะเจอกับเจ้าแรด ซึ่งมอนเตอร์ตัวนี้มีหนังที่หนามาก จึงเป็นความสามารถพิเศษของมันที่เครื่องคิดเลขจะไม่สามารถทำดาเมจได้ เราต้องต่อสู้กับมันแบบตัวต่อตัวด้วยไม้ทีที่เราฝึกฝนมาอย่างดีจากวิชาดรออิ้ง<br><br>
-<img src="https://user-images.githubusercontent.com/39229888/192751893-f758e361-8985-41fe-bee7-bae9cedb4675.gif" width="50%"><br>
+<img src="https://user-images.githubusercontent.com/39229888/192751893-f758e361-8985-41fe-bee7-bae9cedb4675.gif" width="70%"><br>
 
 * ด่านที่ 5 จะเจอกับเจ้าต้นไม้ขี้โมโห ซึ่งมอนเตอร์นี้ไม่ชอบให้ใครยืนอยู่เสมอตัวของมัน เราต้องยอมอยู่ให้ต่ำกว่ามันเพื่อเอาชนะมันให้ได้<br><br>
-<img src="https://user-images.githubusercontent.com/39229888/192751907-09797179-702c-4994-8dbf-a22e22aad918.gif" width="50%"><br>
+<img src="https://user-images.githubusercontent.com/39229888/192751907-09797179-702c-4994-8dbf-a22e22aad918.gif" width="70%"><br>
 
 * ด่านที่ 6 ใต้น้ำ (เก็บไอเทม)<br><br>
-<img src="https://user-images.githubusercontent.com/39229888/192751916-349880b1-dc1a-409e-a975-7b554519f7db.gif" width="50%"><br>
+<img src="https://user-images.githubusercontent.com/39229888/192751916-349880b1-dc1a-409e-a975-7b554519f7db.gif" width="70%"><br>
 
 * ด่านที่ 7 ด่านนี้ดูเหมือนจะเป็นแค่ทางผ่าน แต่มีเจ้าก้อนหินที่มีชีวิตซ่อนอยู่ เมื่อเราเผลอเดินไปสะดุดมัน นั่นหมายความว่าคุณได้ปลุกมันขึ้นมาจากการหลับไหล และมันจะโจมตีคุณอย่างบ้าคลั่ง<br><br>
-<img src="https://user-images.githubusercontent.com/39229888/192751920-ce0bab7b-ef78-4dcf-a03e-9bf9852e310d.gif" width="50%"><br>
+<img src="https://user-images.githubusercontent.com/39229888/192751920-ce0bab7b-ef78-4dcf-a03e-9bf9852e310d.gif" width="70%"><br>
 
 * ด่านที่ 8 จะเจอกับพ่อของต้นไม้ขี้โมโหจากด่านที่ 4 อัตราการยิงของเขาจะช้ามาก เพราะแก่แล้ว ตาเพล่ามัวมองไม่เห็น เราสามารถโจมตีมันจากข้างหลังได้<br><br>
-<img src="https://user-images.githubusercontent.com/39229888/192751927-6b0dfcd1-008c-4206-b1a6-915fb58d16dc.gif" width="50%"><br>
+<img src="https://user-images.githubusercontent.com/39229888/192751927-6b0dfcd1-008c-4206-b1a6-915fb58d16dc.gif" width="70%"><br>
 
 * ด่านที่ 9 เป็นทางผ่าน<br><br>
-<img src="https://user-images.githubusercontent.com/39229888/192751930-b663c5d8-45cf-4c1b-8564-af261f0447ce.gif" width="50%"><br>
+<img src="https://user-images.githubusercontent.com/39229888/192751930-b663c5d8-45cf-4c1b-8564-af261f0447ce.gif" width="70%"><br>
 
 * ด่านที่ 10 เหนื่อยมามากแล้ว กระโดดเห็ดเล่นกันนน<br><br>
-<img src="https://user-images.githubusercontent.com/39229888/192751931-2a8b3e28-787b-402d-8dbc-05e684f3b9fb.gif" width="50%"><br>
+<img src="https://user-images.githubusercontent.com/39229888/192751931-2a8b3e28-787b-402d-8dbc-05e684f3b9fb.gif" width="70%"><br>
 
 ## ด่านบอส :japanese_goblin:
 บอสจะมีรูปแบบการโจมตี 3 รูปแบบ
